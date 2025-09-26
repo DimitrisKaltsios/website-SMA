@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMA Bot - Automate Your Social Media with AI Precision</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <span>SMA Bot</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#features" class="nav-link" data-en="Features" data-el="Χαρακτηριστικά">Features</a>
+                <a href="#examples" class="nav-link" data-en="Examples" data-el="Παραδείγματα">Examples</a>
+                <a href="#how-it-works" class="nav-link" data-en="How It Works" data-el="Πώς Λειτουργεί">How It Works</a>
+                <a href="#contact" class="nav-link" data-en="Contact" data-el="Επικοινωνία">Contact</a>
+                <button class="cta-button" onclick="scrollToContact()" data-en="Get Started" data-el="Ξεκινήστε">Get Started</button>
+                <div class="language-toggle">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="el">EL</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span data-en="Automate Your" data-el="Αυτοματοποίηση">Automate Your</span> 
+                    <span class="gradient-text" data-en="Social Media" data-el="Κοινωνικών Δικτύων">Social Media</span> 
+                    <span data-en="with AI Precision" data-el="με την χρήση AI">with AI Precision</span>
+                </h1>
+                <p class="hero-description" data-en="Transform your Facebook and Instagram presence with our AI-powered Telegram bot. Generate engaging posts, captions, and content automatically - tailored for each client." data-el="Μεταμορφώστε την παρουσία σας στο Facebook και Instagram με το bot Telegram που τροφοδοτείται από AI. Δημιουργήστε ελκυστικές αναρτήσεις, λεζάντες και περιεχόμενο αυτόματα - προσαρμοσμένο για κάθε πελάτη.">
+                    Transform your Facebook and Instagram presence with our AI-powered Telegram bot. 
+                    Generate engaging posts, captions, and content automatically - tailored for each client.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToContact('hero')" data-en="Get Started Now" data-el="Ξεκινήστε Τώρα">
+                        Get Started Now <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-secondary" data-en="View Demo" data-el="Δείτε Demo">
+                        View Demo <i class="fas fa-bolt"></i>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number purple">10K+</span>
+                        <span class="stat-label" data-en="Posts Generated" data-el="Αναρτήσεις Δημιουργήθηκαν">Posts Generated</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number green">50+</span>
+                        <span class="stat-label" data-en="Active Clients" data-el="Ενεργοί Πελάτες">Active Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number purple">24/7</span>
+                        <span class="stat-label" data-en="Automation" data-el="Αυτοματισμός">Automation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="ai-brain">
+                    <div class="brain-core">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="data-streams">
+                        <div class="stream stream-1"></div>
+                        <div class="stream stream-2"></div>
+                        <div class="stream stream-3"></div>
+                    </div>
+                </div>
+                
+                <div class="phone-mockups">
+                    <div class="phone phone-1">
+                        <div class="phone-frame">
+                            <div class="phone-header">
+                                <div class="phone-notch"></div>
+                                <div class="phone-status">
+                                    <span class="time">9:41</span>
+                                    <div class="battery">100%</div>
+                                </div>
+                            </div>
+                            <div class="phone-content telegram-interface">
+                                <div class="app-header">
+                                    <div class="app-icon">
+                                        <i class="fab fa-telegram"></i>
+                                    </div>
+                                    <div class="app-title">SMA Bot</div>
+                                </div>
+                                <div class="chat-messages">
+                                    <div class="message ai-message">
+                                        <div class="message-content">
+                                            <div class="typing-indicator">
+                                                <span></span>
+                                                <span></span>
+                                                <span></span>
+                                            </div>
+                                            <span class="message-text">Generating your weekly content plan...</span>
+                                        </div>
+                                    </div>
+                                    <div class="message user-message">
+                                        <div class="message-content">
+                                            <span class="message-text">Perfect! Post to Facebook and Instagram</span>
+                                        </div>
+                                    </div>
+                                    <div class="message ai-message">
+                                        <div class="message-content">
+                                            <span class="message-text">✅ 7 posts scheduled for this week</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="phone phone-2">
+                        <div class="phone-frame">
+                            <div class="phone-header">
+                                <div class="phone-notch"></div>
+                                <div class="phone-status">
+                                    <span class="time">9:41</span>
+                                    <div class="battery">100%</div>
+                                </div>
+                            </div>
+                            <div class="phone-content facebook-feed">
+                                <div class="app-header">
+                                    <div class="app-icon facebook">
+                                        <i class="fab fa-facebook"></i>
+                                    </div>
+                                    <div class="app-title">Facebook</div>
+                                </div>
+                                <div class="post-card">
+                                    <div class="post-header">
+                                        <div class="post-avatar"></div>
+                                        <div class="post-info">
+                                            <div class="post-name">Your Business</div>
+                                            <div class="post-time">2h</div>
+                                        </div>
+                                    </div>
+                                    <div class="post-content">
+                                        <p>🍕 Just pulled our signature wood-fired pizza out of the oven! The aroma of fresh basil and melted mozzarella is filling the entire restaurant. Who's ready for a slice of heaven? #WoodFiredPizza #FreshIngredients #LocalEats</p>
+                                        <div class="post-image">
+                                            <div class="image-placeholder"></div>
+                                        </div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <span class="action">👍 127</span>
+                                        <span class="action">💬 23</span>
+                                        <span class="action">🔄 8</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="phone phone-3">
+                        <div class="phone-frame">
+                            <div class="phone-header">
+                                <div class="phone-notch"></div>
+                                <div class="phone-status">
+                                    <span class="time">9:41</span>
+                                    <div class="battery">100%</div>
+                                </div>
+                            </div>
+                            <div class="phone-content instagram-feed">
+                                <div class="app-header">
+                                    <div class="app-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </div>
+                                    <div class="app-title">Instagram</div>
+                                </div>
+                                <div class="story-highlights">
+                                    <div class="story-item active"></div>
+                                    <div class="story-item"></div>
+                                    <div class="story-item"></div>
+                                </div>
+                                <div class="post-card">
+                                    <div class="post-header">
+                                        <div class="post-avatar"></div>
+                                        <div class="post-info">
+                                            <div class="post-name">your_business</div>
+                                            <div class="post-time">2h</div>
+                                        </div>
+                                    </div>
+                                    <div class="post-image instagram-image">
+                                        <div class="image-placeholder"></div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <div class="action-icons">
+                                            <i class="far fa-heart"></i>
+                                            <i class="far fa-comment"></i>
+                                            <i class="far fa-paper-plane"></i>
+                                        </div>
+                                        <div class="likes">189 likes</div>
+                                    </div>
+                                    <div class="post-caption">
+                                        <span class="username">your_business</span>
+                                        <span class="caption">Escape the ordinary and dive into a world of flavor with our expertly mixed cocktails! 🍸✨ Round up your crew and experience a taste sensation like no other. #CraftedDrinks #Cheers 🥂💃</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span data-en="Powerful Features for" data-el="Ισχυρά Χαρακτηριστικά για">Powerful Features for</span> 
+                    <span class="gradient-text" data-en="Modern Businesses" data-el="Σύγχρονες Επιχειρήσεις">Modern Businesses</span>
+                </h2>
+                <p class="section-description" data-en="Everything you need to automate your social media presence with AI-powered precision and reliability." data-el="Όλα όσα χρειάζεστε για να αυτοματοποιήσετε την παρουσία σας στα κοινωνικά δίκτυα με ακρίβεια και αξιοπιστία που τροφοδοτείται από AI.">
+                    Everything you need to automate your social media presence with AI-powered precision and reliability.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="AI Content Generation" data-el="Δημιουργία Περιεχομένου AI">AI Content Generation</h3>
+                    <p class="feature-description" data-en="Advanced AI creates engaging posts and captions tailored to your brand voice and audience preferences." data-el="Το προηγμένο AI δημιουργεί ελκυστικές αναρτήσεις και λεζάντες προσαρμοσμένες στη φωνή της μάρκας σας και τις προτιμήσεις του κοινού σας.">
+                        Advanced AI creates engaging posts and captions tailored to your brand voice and audience preferences.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Smart Image Selection" data-el="Έξυπνη Επιλογή Εικόνων">Smart Image Selection</h3>
+                    <p class="feature-description" data-en="AI generates custom images or intelligently finds and configures online images using complex algorithms to ensure perfect brand alignment." data-el="Το AI δημιουργεί προσαρμοσμένες εικόνες ή βρίσκει έξυπνα και διαμορφώνει εικόνες από το διαδίκτυο χρησιμοποιώντας πολύπλοκους αλγόριθμους για να διασφαλίσει την τέλεια ευθυγράμμιση με τη μάρκα.">
+                        AI generates custom images or intelligently finds and configures online images using complex algorithms to ensure perfect brand alignment.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Telegram Bot Management" data-el="Διαχείριση Bot Telegram">Telegram Bot Management</h3>
+                    <p class="feature-description" data-en="Easy-to-use Telegram bot interface for each client with custom commands and real-time control." data-el="Εύκολη στη χρήση διεπαφή bot Telegram για κάθε πελάτη με προσαρμοσμένες εντολές και έλεγχο σε πραγματικό χρόνο.">
+                        Easy-to-use Telegram bot interface for each client with custom commands and real-time control.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Multi-Platform Posting" data-el="Δημοσίευση σε Πολλαπλές Πλατφόρμες">Multi-Platform Posting</h3>
+                    <p class="feature-description" data-en="Seamlessly publish content to Facebook and Instagram with optimized formatting for each platform." data-el="Δημοσιεύστε περιεχόμενο απρόσκοπτα στο Facebook και Instagram με βελτιστοποιημένη μορφοποίηση για κάθε πλατφόρμα.">
+                        Seamlessly publish content to Facebook and Instagram with optimized formatting for each platform.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-plus"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Smart Scheduling" data-el="Έξυπνος Προγραμματισμός">Smart Scheduling</h3>
+                    <p class="feature-description" data-en="Intelligent scheduling system that posts at optimal times for maximum engagement and reach." data-el="Έξυπνο σύστημα προγραμματισμού που δημοσιεύει σε βέλτιστες ώρες για μέγιστη αλληλεπίδραση και εμβέλεια.">
+                        Intelligent scheduling system that posts at optimal times for maximum engagement and reach.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Secure & Reliable" data-el="Ασφαλές & Αξιόπιστο">Secure & Reliable</h3>
+                    <p class="feature-description" data-en="Enterprise-grade security with reliable uptime and data protection for all client accounts." data-el="Ασφάλεια επιχειρηματικού επιπέδου με αξιόπιστο χρόνο λειτουργίας και προστασία δεδομένων για όλους τους λογαριασμούς πελατών.">
+                        Enterprise-grade security with reliable uptime and data protection for all client accounts.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Examples Section -->
+    <section id="examples" class="examples">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span data-en="See Our AI in" data-el="Δείτε το AI μας σε">See Our AI in</span> 
+                    <span class="gradient-text" data-en="Action" data-el="Δράση">Action</span>
+                </h2>
+                <p class="section-description" data-en="Real examples of AI-generated hand-picked and generated posts that have driven engagement and growth for our clients." data-el="Πραγματικά παραδείγματα αναρτήσεων που δημιουργήθηκαν από AI και επιλέχθηκαν με το χέρι, που έχουν οδηγήσει σε αλληλεπίδραση και ανάπτυξη για τους πελάτες μας.">
+                    Real examples of AI-generated hand-picked and generated posts that have driven engagement and growth for our clients.
+                </p>
+            </div>
+            <div class="examples-grid">
+                <div class="example-post">
+                    <div class="post-header">
+                        <div class="post-avatar">
+                            <i class="fas fa-cocktail"></i>
+                        </div>
+                        <div class="post-info">
+                            <h4 data-en="Luxury Bar & Lounge" data-el="Luxury Bar & Lounge">Luxury Bar & Lounge</h4>
+                        </div>
+                        <div class="post-platform">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p data-en="Escape the ordinary and dive into a world of flavor with our expertly mixed cocktails! 🍸✨ Round up your crew and experience a taste sensation like no other. #CraftedDrinks #Cheers 🥂💃" data-el="Δραπετεύστε από το συνηθισμένο και βουτήξτε σε έναν κόσμο γεύσης με τα έμπειρα αναμειγμένα κοκτέιλ μας! 🍸✨ Συγκεντρώστε την παρέα σας και ζήστε μια γευστική αίσθηση σαν καμία άλλη. #CraftedDrinks #Cheers 🥂💃">Escape the ordinary and dive into a world of flavor with our expertly mixed cocktails! 🍸✨ Round up your crew and experience a taste sensation like no other. #CraftedDrinks #Cheers 🥂💃</p>
+                        <div class="post-image">
+                            <img src="img/examplePost1.jpg" alt="Fresh Green Cocktail with Thyme & Cucumber" class="post-image-content" onclick="openImageModal('img/examplePost1.jpg', 'Fresh Green Cocktail with Thyme & Cucumber')">
+                            <div class="image-source-badge web-image">
+                                <i class="fas fa-globe"></i>
+                                <span data-en="Web Image" data-el="Εικόνα Διαδικτύου">Web Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 189</span>
+                        <span><i class="fas fa-comment"></i> 34</span>
+                        <span><i class="fas fa-share"></i> 12</span>
+                    </div>
+                </div>
+
+                <div class="example-post">
+                    <div class="post-header">
+                        <div class="post-avatar">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                        <div class="post-info">
+                            <h4 data-en="Lounge Bar" data-el="Lounge Bar">Lounge Bar</h4>
+                        </div>
+                        <div class="post-platform">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p data-en="Step into our cozy lounge and let your worries melt away. 🍸✨ Tag a friend you'd love to unwind with over a drink! #LoungeVibes #ChillOut" data-el="Μπείτε στο άνετο lounge μας και αφήστε τις ανησυχίες σας να λιώσουν. 🍸✨ Επιλέξτε έναν φίλο που θα θέλατε να χαλαρώσετε μαζί του με ένα ποτό! #LoungeVibes #ChillOut">Step into our cozy lounge and let your worries melt away. 🍸✨ Tag a friend you'd love to unwind with over a drink! #LoungeVibes #ChillOut</p>
+                        <div class="post-image">
+                            <img src="img/examplePost2.jpg" alt="Cozy Lounge Interior" class="post-image-content" onclick="openImageModal('img/examplePost2.jpg', 'Cozy Lounge Interior')">
+                            <div class="image-source-badge web-image">
+                                <i class="fas fa-globe"></i>
+                                <span data-en="Web Image" data-el="Εικόνα Διαδικτύου">Web Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 189</span>
+                        <span><i class="fas fa-comment"></i> 23</span>
+                        <span><i class="fas fa-share"></i> 8</span>
+                    </div>
+                </div>
+
+                <div class="example-post">
+                    <div class="post-header">
+                        <div class="post-avatar">
+                            <i class="fas fa-cocktail"></i>
+                        </div>
+                        <div class="post-info">
+                            <h4 data-en="Mixology Studio" data-el="Mixology Studio">Mixology Studio</h4>
+                        </div>
+                        <div class="post-platform">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p data-en="Witness the artistry of our mixologists as they meticulously craft each of our signature cocktails with precision and creativity. 🍹✨ Come in and experience the magic for yourself! #MixologyMastery #CraftedWithCare #SignatureCocktails" data-el="Παρακολουθήστε την τέχνη των mixologists μας καθώς δημιουργούν προσεκτικά κάθε ένα από τα signature κοκτέιλ μας με ακρίβεια και δημιουργικότητα. 🍹✨ Ελάτε και ζήστε τη μαγεία μόνοι σας! #MixologyMastery #CraftedWithCare #SignatureCocktails">Witness the artistry of our mixologists as they meticulously craft each of our signature cocktails with precision and creativity. 🍹✨ Come in and experience the magic for yourself! #MixologyMastery #CraftedWithCare #SignatureCocktails</p>
+                        <div class="post-image">
+                            <img src="img/examplePost3.jpg" alt="Mixologist Crafting Cocktails" class="post-image-content" onclick="openImageModal('img/examplePost3.jpg', 'Mixologist Crafting Cocktails')">
+                            <div class="image-source-badge web-image">
+                                <i class="fas fa-globe"></i>
+                                <span data-en="Web Image" data-el="Εικόνα Διαδικτύου">Web Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 312</span>
+                        <span><i class="fas fa-comment"></i> 29</span>
+                        <span><i class="fas fa-share"></i> 15</span>
+                    </div>
+                </div>
+
+
+
+
+
+
+                <div class="example-post">
+                    <div class="post-header">
+                        <div class="post-avatar">
+                            <i class="fas fa-cocktail"></i>
+                        </div>
+                        <div class="post-info">
+                            <h4 data-en="Cocktail Bar" data-el="Cocktail Bar">Cocktail Bar</h4>
+                        </div>
+                        <div class="post-platform">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p data-en="Crafting perfection, one cocktail at a time! 🍸✨ Our signature drinks are a symphony of flavors, colors, and creativity. From classic martinis to innovative creations, every sip tells a story. #CocktailArt #Mixology #CraftDrinks" data-el="Δημιουργώντας την τελειότητα, ένα κοκτέιλ τη φορά! 🍸✨ Τα signature ποτά μας είναι μια συμφωνία γεύσεων, χρωμάτων και δημιουργικότητας. Από κλασικά martini μέχρι καινοτόμες δημιουργίες, κάθε γουλιά λέει μια ιστορία. #CocktailArt #Mixology #CraftDrinks">Crafting perfection, one cocktail at a time! 🍸✨ Our signature drinks are a symphony of flavors, colors, and creativity. From classic martinis to innovative creations, every sip tells a story. #CocktailArt #Mixology #CraftDrinks</p>
+                        <div class="post-image">
+                            <img src="img/examplePost4.jpg" alt="Fine Dining Dish Presentation" class="post-image-content" onclick="openImageModal('img/examplePost4.jpg', 'Fine Dining Dish Presentation')">
+                            <div class="image-source-badge ai-generated">
+                                <i class="fas fa-robot"></i>
+                                <span data-en="AI Generated" data-el="Δημιουργήθηκε από AI">AI Generated</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 267</span>
+                        <span><i class="fas fa-comment"></i> 42</span>
+                        <span><i class="fas fa-share"></i> 18</span>
+                    </div>
+                </div>
+
+                <div class="example-post">
+                    <div class="post-header">
+                        <div class="post-avatar">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="post-info">
+                            <h4 data-en="Design Studio" data-el="Design Studio">Design Studio</h4>
+                        </div>
+                        <div class="post-platform">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p data-en="Where creativity meets innovation! ✨ Our design studio transforms ideas into stunning visual experiences. From branding to digital art, we craft designs that tell your story beautifully. 🎨✨ #DesignStudio #CreativeVision #VisualArt" data-el="Όπου η δημιουργικότητα συναντά την καινοτομία! ✨ Το design studio μας μεταμορφώνει ιδέες σε εντυπωσιακές οπτικές εμπειρίες. Από branding μέχρι digital art, δημιουργούμε σχέδια που λένε την ιστορία σας όμορφα. 🎨✨ #DesignStudio #CreativeVision #VisualArt">Where creativity meets innovation! ✨ Our design studio transforms ideas into stunning visual experiences. From branding to digital art, we craft designs that tell your story beautifully. 🎨✨ #DesignStudio #CreativeVision #VisualArt</p>
+                        <div class="post-image">
+                            <img src="img/examplePost5.jpg" alt="Fashion Collection Display" class="post-image-content" onclick="openImageModal('img/examplePost5.jpg', 'Fashion Collection Display')">
+                            <div class="image-source-badge ai-generated">
+                                <i class="fas fa-robot"></i>
+                                <span data-en="AI Generated" data-el="Δημιουργήθηκε από AI">AI Generated</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 156</span>
+                        <span><i class="fas fa-comment"></i> 28</span>
+                        <span><i class="fas fa-share"></i> 9</span>
+                    </div>
+                </div>
+
+                <div class="example-post">
+                    <div class="post-header">
+                        <div class="post-avatar">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <div class="post-info">
+                            <h4 data-en="Cafe Bar" data-el="Cafe Bar">Cafe Bar</h4>
+                        </div>
+                        <div class="post-platform">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p data-en="🍸 TODAY'S SPECIAL: Layered Cocktail Delight! 🍸✨ Experience our signature multi-layered cocktail with fresh citrus and a playful twist. Perfect for unwinding after work or celebrating the weekend! Limited time offer - don't miss out! #TodaysSpecial #CocktailOffer #CafeBar #HappyHour" data-el="🍸 ΣΗΜΕΡΙΝΟ ΣΠΕΣΙΑΛ: Layered Cocktail Delight! 🍸✨ Ζήστε το signature πολυστρωματικό κοκτέιλ μας με φρέσκο εσπεριδοειδές και μια παιχνιδιάρικη πινελιά. Τέλειο για χαλάρωση μετά τη δουλειά ή γιορτή του σαββατοκύριακου! Προσφορά περιορισμένου χρόνου - μη χάσετε! #TodaysSpecial #CocktailOffer #CafeBar #HappyHour">🍸 TODAY'S SPECIAL: Layered Cocktail Delight! 🍸✨ Experience our signature multi-layered cocktail with fresh citrus and a playful twist. Perfect for unwinding after work or celebrating the weekend! Limited time offer - don't miss out! #TodaysSpecial #CocktailOffer #CafeBar #HappyHour</p>
+                        <div class="post-image">
+                            <img src="img/examplePost6.jpg" alt="Layered Cocktail Special Offer" class="post-image-content" onclick="openImageModal('img/examplePost6.jpg', 'Layered Cocktail Special Offer')">
+                            <div class="image-source-badge ai-generated">
+                                <i class="fas fa-robot"></i>
+                                <span data-en="AI Generated" data-el="Δημιουργήθηκε από AI">AI Generated</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 198</span>
+                        <span><i class="fas fa-comment"></i> 31</span>
+                        <span><i class="fas fa-share"></i> 14</span>
+                    </div>
+                </div>
+            </div>
+            <div class="examples-cta">
+                <p class="examples-cta-text" data-en="Want to see more examples tailored to your industry?" data-el="Θέλετε να δείτε περισσότερα παραδείγματα προσαρμοσμένα στον κλάδο σας;">Want to see more examples tailored to your industry?</p>
+                <button class="btn-primary" onclick="scheduleDemo()" data-en="Schedule a Demo" data-el="Προγραμματίστε ένα Demo">Schedule a Demo</button>
+            </div>
+            <div class="examples-disclaimer">
+                <p class="disclaimer-text" data-en="*Disclaimer: Banner colors and hashtags can be customized to match each company's brand identity and marketing needs. The current configuration serves as a template example." data-el="*Προσοχή: Τα χρώματα των banner και τα hashtags μπορούν να προσαρμοστούν για να ταιριάζουν με την ταυτότητα μάρκας και τις ανάγκες μάρκετινγκ κάθε εταιρείας. Η τρέχουσα διαμόρφωση χρησιμεύει ως παράδειγμα προτύπου.">
+                    *Disclaimer: Banner colors and hashtags can be customized to match each company's brand identity and marketing needs. The current configuration serves as a template example.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span data-en="How It" data-el="Πώς">How It</span> 
+                    <span class="gradient-text" data-en="Works" data-el="Λειτουργεί">Works</span>
+                </h2>
+                <p class="section-description" data-en="Get up and running with automated social media in three simple steps" data-el="Ξεκινήστε με αυτοματοποιημένα κοινωνικά δίκτυα σε τρία απλά βήματα">
+                    Get up and running with automated social media in three simple steps
+                </p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Weekly Plan Generation" data-el="Δημιουργία Εβδομαδιαίου Σχεδίου">Weekly Plan Generation</h3>
+                    <p class="step-description" data-en="Every Monday, our AI automatically generates a complete weekly content plan with engaging posts and captions tailored to your brand." data-el="Κάθε Δευτέρα, το AI μας δημιουργεί αυτόματα ένα πλήρες εβδομαδιαίο σχέδιο περιεχομένου με ελκυστικές αναρτήσεις και λεζάντες προσαρμοσμένες στη μάρκα σας.">
+                        Every Monday, our AI automatically generates a complete weekly content plan with engaging posts and captions tailored to your brand.
+                    </p>
+                </div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Review & Approve" data-el="Επιθεώρηση & Έγκριση">Review & Approve</h3>
+                    <p class="step-description" data-en="You review the generated content via your Telegram bot and can accept the plan as-is or request specific changes and adjustments." data-el="Επιθεωρείτε το δημιουργημένο περιεχόμενο μέσω του bot Telegram σας και μπορείτε να αποδεχτείτε το σχέδιο ως έχει ή να ζητήσετε συγκεκριμένες αλλαγές και προσαρμογές.">
+                        You review the generated content via your Telegram bot and can accept the plan as-is or request specific changes and adjustments.
+                    </p>
+                </div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Scheduled Publishing" data-el="Προγραμματισμένη Δημοσίευση">Scheduled Publishing</h3>
+                    <p class="step-description" data-en="Once approved, your content automatically publishes to Facebook and Instagram at the optimal scheduled times throughout the week." data-el="Μόλις εγκριθεί, το περιεχόμενό σας δημοσιεύεται αυτόματα στο Facebook και Instagram στις βέλτιστες προγραμματισμένες ώρες καθ' όλη την εβδομάδα.">
+                        Once approved, your content automatically publishes to Facebook and Instagram at the optimal scheduled times throughout the week.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-form-section">
+                    <h2 class="contact-title" data-en="Ready to Get Started?" data-el="Έτοιμοι να Ξεκινήσετε;">Ready to Get Started?</h2>
+                    <p class="contact-subtitle" data-en="Contact us today to set up your personalized AI social media automation solution." data-el="Επικοινωνήστε μαζί μας σήμερα για να ρυθμίσετε τη λύση αυτοματοποίησης κοινωνικών δικτύων AI που σας προσαρμόζεται.">Contact us today to set up your personalized AI social media automation solution.</p>
+                    
+                    <div class="contact-form-container">
+                        <div class="form-section">
+                            <h3 class="form-title" data-en="Send us a message" data-el="Στείλτε μας ένα μήνυμα">Send us a message</h3>
+                            <form class="contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName" data-en="First Name" data-el="Όνομα">First Name</label>
+                                        <input type="text" id="firstName" value="John" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="lastName" data-en="Last Name" data-el="Επώνυμο">Last Name</label>
+                                        <input type="text" id="lastName" value="Doe" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" data-en="Email" data-el="Email">Email</label>
+                                    <input type="email" id="email" value="john@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="businessType" data-en="Business Type" data-el="Τύπος Επιχείρησης">Business Type</label>
+                                    <input type="text" id="businessType" placeholder="E.g., Restaurant, E-commerce, Agency" data-en-placeholder="E.g., Restaurant, E-commerce, Agency" data-el-placeholder="Π.χ., Εστιατόριο, E-commerce, Γραφείο">
+                                </div>
+                                <div class="form-group">
+                                    <label for="message" data-en="Message" data-el="Μήνυμα">Message</label>
+                                    <textarea id="message" placeholder="Tell us about your social media goals and how we can help..." data-en-placeholder="Tell us about your social media goals and how we can help..." data-el-placeholder="Πείτε μας για τους στόχους σας στα κοινωνικά δίκτυα και πώς μπορούμε να βοηθήσουμε..."></textarea>
+                                </div>
+                                <button type="submit" class="btn-primary" data-en="Send Message" data-el="Στείλτε Μήνυμα">Send Message</button>
+                            </form>
+                        </div>
+                        
+                        <div class="contact-info-section">
+                            <h3 class="contact-info-title" data-en="Get in touch" data-el="Επικοινωνήστε">Get in touch</h3>
+                            <p class="contact-info-description" data-en="Have questions about our AI automation service? We're here to help you transform your social media presence with cutting-edge technology." data-el="Έχετε ερωτήσεις για την υπηρεσία αυτοματοποίησης AI μας; Είμαστε εδώ για να σας βοηθήσουμε να μεταμορφώσετε την παρουσία σας στα κοινωνικά δίκτυα με τεχνολογία αιχμής.">
+                                Have questions about our AI automation service? We're here to help you transform your social media presence with cutting-edge technology.
+                            </p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <div class="contact-icon purple">
+                                        <i class="fab fa-telegram"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <span class="contact-label">Telegram</span>
+                                        <span class="contact-value">@your_bot_contact</span>
+                                    </div>
+                                </div>
+                                <div class="contact-method">
+                                    <div class="contact-icon green">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <span class="contact-label">Email</span>
+                                        <span class="contact-value">hello@yourbusiness.com</span>
+                                    </div>
+                                </div>
+                                <div class="contact-method">
+                                    <div class="contact-icon purple">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <span class="contact-label">Phone</span>
+                                        <span class="contact-value">+1 (555) 123-4567</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="demo-section">
+                                <h4 class="demo-title" data-en="Quick Demo Available" data-el="Γρήγορο Demo Διαθέσιμο">Quick Demo Available</h4>
+                                <p class="demo-description" data-en="See our AI automation in action with a personalized demo" data-el="Δείτε την αυτοματοποίηση AI μας σε δράση με ένα προσωποποιημένο demo">See our AI automation in action with a personalized demo</p>
+                                <button class="btn-demo" data-en="Schedule Demo" data-el="Προγραμματισμός Demo">Schedule Demo</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <span>SMA Bot</span>
+                    </div>
+                    <p class="footer-description" data-en="Revolutionizing social media management with AI-powered automation. Generate, schedule, and publish engaging content across Facebook and Instagram effortlessly." data-el="Επανάσταση στη διαχείριση κοινωνικών δικτύων με αυτοματοποίηση που τροφοδοτείται από AI. Δημιουργήστε, προγραμματίστε και δημοσιεύστε ελκυστικό περιεχόμενο στο Facebook και Instagram χωρίς κόπο.">
+                        Revolutionizing social media management with AI-powered automation. Generate, schedule, and publish engaging content across Facebook and Instagram effortlessly.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-en="Services" data-el="Υπηρεσίες">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-en="AI Content Generation" data-el="Δημιουργία Περιεχομένου AI">AI Content Generation</a></li>
+                        <li><a href="#" data-en="Telegram Bot Setup" data-el="Ρύθμιση Bot Telegram">Telegram Bot Setup</a></li>
+                        <li><a href="#" data-en="Social Media Automation" data-el="Αυτοματοποίηση Κοινωνικών Δικτύων">Social Media Automation</a></li>
+                        <li><a href="#" data-en="Custom Integrations" data-el="Προσαρμοσμένες Ενσωματώσεις">Custom Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-en="Contact" data-el="Επικοινωνία">Contact</h4>
+                    <div class="footer-contact">
+                        <div class="footer-contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <span>@your_bot_contact</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@yourbusiness.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <span data-en="© 2024 SMA Bot. All rights reserved." data-el="© 2024 SMA Bot. Όλα τα δικαιώματα διατηρούνται.">© 2024 SMA Bot. All rights reserved.</span>
+                </div>
+                <div class="footer-nav">
+                    <a href="privacy-policy.html" data-en="Privacy Policy" data-el="Πολιτική Απορρήτου">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-en="Terms of Service" data-el="Όροι Υπηρεσίας">Terms of Service</a>
+                    <a href="#" data-en="Support" data-el="Υποστήριξη">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Demo Scheduling Modal -->
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" data-en="Schedule Your Demo" data-el="Προγραμματίστε το Demo σας">Schedule Your Demo</h2>
+                <span class="close" onclick="closeDemoModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="demo-visual">
+                        <div class="demo-robot">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="demo-posts">
+                            <div class="demo-post">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                            </div>
+                            <div class="demo-post">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </div>
+                            <div class="demo-post">
+                                <i class="fab fa-telegram"></i>
+                                <span>Telegram</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="modal-description" data-en="Book a personalized demo to see how our AI can transform your social media presence. Choose a convenient time and we'll show you exactly how it works." data-el="Κλείστε ένα προσωποποιημένο demo για να δείτε πώς το AI μας μπορεί να μεταμορφώσει την παρουσία σας στα κοινωνικά δίκτυα. Επιλέξτε μια βολική ώρα και θα σας δείξουμε ακριβώς πώς λειτουργεί.">
+                    Book a personalized demo to see how our AI can transform your social media presence. 
+                    Choose a convenient time and we'll show you exactly how it works.
+                </p>
+                <form class="demo-form" id="demoForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="demoFirstName" data-en="First Name *" data-el="Όνομα *">First Name *</label>
+                            <input type="text" id="demoFirstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="demoLastName" data-en="Last Name *" data-el="Επώνυμο *">Last Name *</label>
+                            <input type="text" id="demoLastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="demoEmail" data-en="Email *" data-el="Email *">Email *</label>
+                            <input type="email" id="demoEmail" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="demoPhone" data-en="Phone" data-el="Τηλέφωνο">Phone</label>
+                            <input type="tel" id="demoPhone" name="phone">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoBusiness" data-en="Business Name *" data-el="Όνομα Επιχείρησης *">Business Name *</label>
+                        <input type="text" id="demoBusiness" name="businessName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoIndustry" data-en="Industry *" data-el="Κλάδος *">Industry *</label>
+                        <select id="demoIndustry" name="industry" required>
+                            <option value="" data-en="Select your industry" data-el="Επιλέξτε τον κλάδο σας">Select your industry</option>
+                            <option value="restaurant" data-en="Restaurant & Food" data-el="Εστιατόριο & Φαγητό">Restaurant & Food</option>
+                            <option value="retail" data-en="Retail & E-commerce" data-el="Λιανική & E-commerce">Retail & E-commerce</option>
+                            <option value="fitness" data-en="Fitness & Wellness" data-el="Γυμναστήριο & Υγεία">Fitness & Wellness</option>
+                            <option value="tech" data-en="Technology" data-el="Τεχνολογία">Technology</option>
+                            <option value="creative" data-en="Creative Agency" data-el="Δημιουργικό Γραφείο">Creative Agency</option>
+                            <option value="healthcare" data-en="Healthcare" data-el="Υγεία">Healthcare</option>
+                            <option value="education" data-en="Education" data-el="Εκπαίδευση">Education</option>
+                            <option value="real-estate" data-en="Real Estate" data-el="Ακίνητα">Real Estate</option>
+                            <option value="other" data-en="Other" data-el="Άλλο">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoGoals" data-en="What are your social media goals? *" data-el="Ποιoi είναι οι στόχοι σας στα κοινωνικά δίκτυα; *">What are your social media goals? *</label>
+                        <textarea id="demoGoals" name="goals" placeholder="Tell us about your current social media challenges and what you hope to achieve..." data-en-placeholder="Tell us about your current social media challenges and what you hope to achieve..." data-el-placeholder="Πείτε μας για τις τρέχουσες προκλήσεις σας στα κοινωνικά δίκτυα και τι ελπίζετε να επιτύχετε..." required></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="demoDate" data-en="Preferred Date *" data-el="Προτιμώμενη Ημερομηνία *">Preferred Date *</label>
+                            <input type="date" id="demoDate" name="preferredDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="demoTime" data-en="Preferred Time *" data-el="Προτιμώμενη Ώρα *">Preferred Time *</label>
+                            <select id="demoTime" name="preferredTime" required>
+                                <option value="" data-en="Select time" data-el="Επιλέξτε ώρα">Select time</option>
+                                <option value="09:00" data-en="9:00 AM" data-el="9:00 ΠΜ">9:00 AM</option>
+                                <option value="10:00" data-en="10:00 AM" data-el="10:00 ΠΜ">10:00 AM</option>
+                                <option value="11:00" data-en="11:00 AM" data-el="11:00 ΠΜ">11:00 AM</option>
+                                <option value="12:00" data-en="12:00 PM" data-el="12:00 ΜΜ">12:00 PM</option>
+                                <option value="13:00" data-en="1:00 PM" data-el="1:00 ΜΜ">1:00 PM</option>
+                                <option value="14:00" data-en="2:00 PM" data-el="2:00 ΜΜ">2:00 PM</option>
+                                <option value="15:00" data-en="3:00 PM" data-el="3:00 ΜΜ">3:00 PM</option>
+                                <option value="16:00" data-en="4:00 PM" data-el="4:00 ΜΜ">4:00 PM</option>
+                                <option value="17:00" data-en="5:00 PM" data-el="5:00 ΜΜ">5:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoPlatform" data-en="Which platforms do you use? (Select all that apply)" data-el="Ποιες πλατφόρμες χρησιμοποιείτε; (Επιλέξτε όλες που ισχύουν)">Which platforms do you use? (Select all that apply)</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="platforms" value="facebook">
+                                <span class="checkmark"></span>
+                                <span data-en="Facebook" data-el="Facebook">Facebook</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="platforms" value="instagram">
+                                <span class="checkmark"></span>
+                                <span data-en="Instagram" data-el="Instagram">Instagram</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="platforms" value="telegram">
+                                <span class="checkmark"></span>
+                                <span data-en="Telegram" data-el="Telegram">Telegram</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="platforms" value="linkedin">
+                                <span class="checkmark"></span>
+                                <span data-en="LinkedIn" data-el="LinkedIn">LinkedIn</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" value="yes">
+                            <span class="checkmark"></span>
+                            <span data-en="Subscribe to our newsletter for AI social media tips" data-el="Εγγραφείτε στο newsletter μας για συμβουλές AI κοινωνικών δικτύων">Subscribe to our newsletter for AI social media tips</span>
+                        </label>
+                    </div>
+                    <div class="modal-actions">
+                        <button type="button" class="btn-secondary" onclick="closeDemoModal()" data-en="Cancel" data-el="Ακύρωση">Cancel</button>
+                        <button type="submit" class="btn-primary" data-en="Schedule Demo" data-el="Προγραμματισμός Demo">Schedule Demo</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <div class="image-modal-content">
+            <span class="image-modal-close" onclick="closeImageModal()">&times;</span>
+            <img id="modalImage" src="" alt="" class="modal-image-full">
+            <div class="image-modal-caption">
+                <h3 id="modalCaption"></h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
