@@ -210,7 +210,7 @@ function openWhatsApp() {
 function openEmail() {
     const subject = encodeURIComponent("Interest in AI Social Bot Service");
     const body = encodeURIComponent("Hi,\n\nI'm interested in learning more about your AI Social Bot service. Could you please provide more information about:\n\n• Pricing\n• Features\n• Demo availability\n\nThank you!");
-    const emailUrl = `mailto:hello@yourbusiness.com?subject=${subject}&body=${body}`;
+    const emailUrl = `mailto:contact@atlasgenai.gr?subject=${subject}&body=${body}`;
     window.open(emailUrl);
 }
 
@@ -246,8 +246,7 @@ function handleDemoSubmission() {
         goals: formData.get('goals'),
         preferredDate: formData.get('preferredDate'),
         preferredTime: formData.get('preferredTime'),
-        platforms: formData.getAll('platforms'),
-        newsletter: formData.get('newsletter')
+    platforms: formData.getAll('platforms')
     };
     
     // Show loading state
@@ -287,6 +286,23 @@ document.addEventListener('keydown', function(event) {
     if (event.key === 'Escape') {
         closeDemoModal();
         closeImageModal();
+    }
+});
+
+// Ensure Cancel buttons close the demo modal even if inline handlers fail
+document.addEventListener('DOMContentLoaded', function() {
+    try {
+        const cancelButtons = document.querySelectorAll('.modal-cancel');
+        cancelButtons.forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                // prevent default in case button is inside a form
+                e.preventDefault();
+                if (typeof closeDemoModal === 'function') closeDemoModal();
+            });
+        });
+    } catch (err) {
+        // fail silently - this is a defensive measure
+        console.warn('Modal cancel listener setup failed', err);
     }
 });
 
@@ -499,6 +515,16 @@ function debounce(func, wait) {
         clearTimeout(timeout);
         timeout = setTimeout(later, wait);
     };
+}
+
+// Support email prompt function
+function promptSupportEmail(event) {
+    event.preventDefault();
+    const email = prompt('Please enter your email address for support:');
+    if (email && email.trim()) {
+        // Create mailto link and open it
+        window.location.href = `mailto:contact@atlasgenai.gr?subject=Support Request&body=Email: ${encodeURIComponent(email)}%0A%0APlease describe your issue below:%0A`;
+    }
 }
 
 // Performance optimization: Throttle scroll events
